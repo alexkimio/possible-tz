@@ -1,4 +1,4 @@
-# Timezone Detector 🌍
+# possible-tz
 
 A lightweight, zero-dependency library to determine possible IANA timezones by comparing local time and UTC time.
 
