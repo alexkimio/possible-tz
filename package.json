@@ -1,7 +1,8 @@
 {
-  "name": "timezone",
-  "version": "1.0.0",
+  "name": "possible-tz",
+  "version": "1.0.1",
   "description": "",
+  "license": "MIT",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
@@ -12,5 +13,11 @@
     "tsx": "^4.21.0",
     "typescript": "^5.5.3"
   },
-  "private": true
+  "private": false,
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

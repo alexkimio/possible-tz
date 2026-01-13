@@ -8,22 +8,22 @@ This library helps you identify which timezones a user might be in when you know
 
 ## Key Features
 
-- 🎯 **High Accuracy**: Determines timezones by comparing specific moments in time.
-- 🕒 **DST Support**: Naturally handles Daylight Saving Time transitions.
-- 🌏 **Comprehensive**: Supports non-standard offsets (e.g., India UTC+5:30 or Nepal UTC+5:45).
-- ⚡️ **High Performance**: Caches formatters for efficient repeated lookups.
-- 📦 **Lightweight**: Zero external dependencies, leveraging the built-in `Intl.DateTimeFormat` API.
+- **High Accuracy**: Determines timezones by comparing specific moments in time.
+- **DST Support**: Naturally handles Daylight Saving Time transitions.
+- **Comprehensive**: Supports non-standard offsets (e.g., India UTC+5:30 or Nepal UTC+5:45).
+- **High Performance**: Caches formatters for efficient repeated lookups.
+- **Lightweight**: Zero external dependencies, leveraging the built-in `Intl.DateTimeFormat` API.
 
 ## Installation
 
 ```bash
-npm install @alexkimio/timezone
+npm install possible-tz
 ```
 
 ## Quick Start
 
 ```typescript
-import { getPossibleTimezones, CheckingDateTime, UtcDateTime } from './src/index';
+import { getPossibleTimezones, CheckingDateTime, UtcDateTime } from 'possible-tz';
 
 // Example for Tokyo (UTC+9)
 // January 1, 2024, 18:00:00 local time
@@ -63,18 +63,6 @@ A class representing the UTC reference time components.
 **Constructor:** `(year, month, date, hours, minutes, seconds?)`
 - `month` is 0-indexed (0 = January).
 - `seconds` defaults to 0.
-
-## Development
-
-### Build
-```bash
-npm run build
-```
-
-### Testing
-```bash
-npm test
-```
 
 ## License
 
